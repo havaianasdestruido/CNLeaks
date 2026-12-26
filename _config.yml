@@ -3,3 +3,5 @@
 # even though the site is served from the custom domain.
 url: https://pato.is-a.dev
 baseurl: /CNLeaks
+title: CNLeaks
+description: Open archive of leaked Cartoon Network production assets — Gumball, Regular Show, Robot Chicken and Teen Titans Flash, Photoshop and storyboard files.
